@@ -18,3 +18,4 @@ yarn.lock
 .eslintcache
 .vitest-attachments/
 __screenshots__/
+config.bat
