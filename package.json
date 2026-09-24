@@ -51,7 +51,7 @@
     "test": "vitest --project=chromium",
     "test:ui": "vitest --project=chromium --ui --browser.headless=false",
     "coverage": "vitest --run --project=chromium --coverage",
-    "build": "rollup --config build/rollup-config.js",
+    "build": "node init && rollup --config build/rollup-config.js",
     "watch": "npm run build -- --watch",
     "lint": "eslint . --cache",
     "lintfix": "npm run lint -- --fix",
